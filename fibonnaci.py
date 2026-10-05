@@ -5,4 +5,5 @@ def fib(n):
 n=int(input("enter the nth term for fibo = "))
 print("the fibonacci number is=",fib(n))
 
+
             

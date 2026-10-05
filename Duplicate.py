@@ -5,7 +5,7 @@ def containsDuplicate(nums):
             return False
         else:
             return True
-nums=[1,2,3,4,1,2]
+nums=[1,2,3,4]
 print(nums)
 print("contains duplicate=",containsDuplicate(nums))
         

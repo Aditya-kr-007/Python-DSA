@@ -8,7 +8,7 @@ def rotate(nums,k):
         reverse(nums,k, n - 1)
         return nums
     
-def reverse(nums, left: int, right: int):
+def reverse(nums, left, right):
             while left < right:
                 nums[left], nums[right] = nums[right], nums[left]
                 left += 1
